@@ -1,6 +1,8 @@
+
+
 clone this repo
 ```
-git clone https://github.com/samkrnl/israfetch
+git clone https://github.com/exiledq/israfetch
 ```
 cd into it
 ```bash
