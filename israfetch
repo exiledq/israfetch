@@ -7,7 +7,7 @@ set reset (set_color normal)
 set os "MossadOS"
 set kernel (uname -r)
 set host "b.netanyahu"
-set location tel.aviv
+set location "tel.aviv"
 set uptime (uptime -p | string replace "up " "")
 set mem_used (free -m | awk '/Mem:/ {print $3}')
 set mem_total (free -m | awk '/Mem:/ {print $2}')
